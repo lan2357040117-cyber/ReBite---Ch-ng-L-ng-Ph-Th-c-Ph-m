@@ -1,0 +1,7 @@
+{
+  "name": "ReBite - Chống Lãng Phí Thực Phẩm",
+  "description": "Nền tảng mua bán, trao đổi và quyên góp thực phẩm sắp hết hạn để bảo vệ môi trường và hỗ trợ cộng đồng.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
